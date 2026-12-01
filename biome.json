@@ -17,7 +17,6 @@
       "!**/dist",
       "!**/build",
       "!**/lib",
-      "!**/coverage",
       "!**/*.generated.*",
       "!**/*.gen.ts",
       "!**/*.d.ts"
@@ -80,8 +79,6 @@
         "noDebugger": "off",
         "noDoubleEquals": "warn",
         "noExplicitAny": "off",
-        "noFocusedTests": "warn",
-        "noSkippedTests": "off",
         "useAwait": "off"
       },
       "nursery": {
@@ -149,26 +146,6 @@
             "noParameterAssign": "off"
           },
           "nursery": {}
-        }
-      }
-    },
-    {
-      "includes": ["**/*.test.{js,ts}", "**/*.spec.{js,ts}", "**/__tests__/**", "**/test/**", "**/tests/**"],
-      "linter": {
-        "rules": {
-          "suspicious": {
-            "noConsole": "off",
-            "noFocusedTests": "warn",
-            "noSkippedTests": "off",
-            "noExplicitAny": "off",
-            "useAwait": "off"
-          },
-          "correctness": {
-            "noUnusedVariables": "off"
-          },
-          "security": {
-            "noSecrets": "off"
-          }
         }
       }
     },

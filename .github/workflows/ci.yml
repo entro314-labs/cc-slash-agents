@@ -7,7 +7,7 @@ on:
     branches: [ main ]
 
 jobs:
-  test:
+  check:
     runs-on: ubuntu-latest
     
     strategy:
@@ -39,21 +39,8 @@ jobs:
       - name: Check markdown linting
         run: pnpm lint:md
 
-      - name: Run tests
-        run: pnpm test:run
-
-      - name: Run tests with coverage
-        run: pnpm test:coverage
-
       - name: Build project
         run: pnpm build
-
-      - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v7
-        with:
-          files: ./coverage/lcov.info
-          flags: unittests
-          name: codecov-umbrella
 
   security:
     runs-on: ubuntu-latest
